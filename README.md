@@ -11,10 +11,15 @@
 - 🤓 You can call me a weeb: I love anime, manga and video games
 
 ## Featured projects
+- 🦾 **[SO-101 robot arm](https://github.com/FoxaxeWasTaken/Robotics)** — ROS 2 stack (Python, OpenCV, MuJoCo) built in a team of 3: the arm plays Connect Four against you in simulation (camera reads the grid, negamax engine, inverse kinematics) and does pick & place on the real robot. I owned the hardware driver, the Docker infrastructure and the CI.
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/FoxaxeWasTaken/Robotics/main/docs/project/media/demo_connect4.gif" height="220" alt="The simulated SO-101 arm playing Connect Four">
+</p>
+
 - 🚀 **[R-Type](https://github.com/Miou-zora/R-Type)** — C++ multiplayer shoot 'em up built on our own ECS engine, networked over UDP. I wrote the network client (message queue, acknowledgement system).
 - 💡 **[Raytracer](https://github.com/ripel2/OOP_raytracer_2023)** — C++ 3D rendering engine with plugin-based primitives and lights. I added multithreaded rendering, supersampling anti-aliasing and Phong lighting.
 - 🍕 **[Plazza](https://github.com/FoxaxeWasTaken/plazza-de-la-mama)** — C++ pizzeria simulation: kitchens as processes, cooks as threads in a thread pool, inter-process communication through named pipes.
-<!-- - 🦾 **Robot arm** — coming soon! -->
 
 ## IRL
 
@@ -53,6 +58,9 @@
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MuJoCo](https://img.shields.io/badge/🦾_MuJoCo-0B6E4F?style=for-the-badge)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ### Embedded & Platforms
